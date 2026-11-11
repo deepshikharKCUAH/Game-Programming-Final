@@ -1141,7 +1141,6 @@ GameObject:
   - component: {fileID: 2083175532}
   - component: {fileID: 2083175531}
   - component: {fileID: 2083175535}
-  - component: {fileID: 2083175536}
   m_Layer: 5
   m_Name: DialogueCanvas
   m_TagString: Untagged
@@ -1246,15 +1245,3 @@ MonoBehaviour:
   speakerNameText: {fileID: 999927192}
   dialogueText: {fileID: 1157514032}
   advanceKey: 101
---- !u!114 &2083175536
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2083175530}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0dd71f132fea62d4abbb1941ed6981d8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
