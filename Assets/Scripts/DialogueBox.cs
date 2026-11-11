@@ -60,7 +60,7 @@ public class DialogueBox : MonoBehaviour
         // default states
         DialogueLines = lines;
         CurrentLineIndex = 0;
-        OpenPublic = true;
+        Open = true;
 
         // activate the panel
         dialoguePanel.SetActive(true);
@@ -93,22 +93,22 @@ public class DialogueBox : MonoBehaviour
     private void DisplayCurrentLine()
     {
         // show item in list
-        DialogueLine currentline = DialogueLines[CurrentLineIndex];
+        DialogueLine currentLine = DialogueLines[CurrentLineIndex];
 
-        speakerNameText.text = currentline.speakerName;
-        dialoguetext.text = currentLine.dialoguetext;
+        speakerNameText.text = currentLine.SpeakerName;
+        dialogueText.text = currentLine.DialogueText;
 
     }
 
     public void CloseDialogue()
     {
         // close list
-        OpenPublic = false;
+        Open = false;
 
         // hide panel as long as it exists
         if (dialoguePanel != null)
         {
-            Dialoguepanel.SetActive(false);
+            dialoguePanel.SetActive(false);
         }
 
     }
