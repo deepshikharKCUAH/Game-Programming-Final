@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2488572710735951668}
   - component: {fileID: 3544828950802249791}
   m_Layer: 0
-  m_Name: Basement
+  m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
