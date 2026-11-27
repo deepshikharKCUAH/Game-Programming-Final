@@ -56,4 +56,13 @@ public class movement : MonoBehaviour
             isGrounded = false;
         }
     }
+
+    // Checking to see if the player is still colliding with the ground
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = true;
+        }
+    }
 }
