@@ -230,11 +230,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &350903366 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4478429229462651661, guid: 98599753824859442bef15b74d2675b5, type: 3}
-  m_PrefabInstance: {fileID: 844198888}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &448607684
 GameObject:
   m_ObjectHideFlags: 0
@@ -559,7 +554,6 @@ GameObject:
   - component: {fileID: 823839559}
   - component: {fileID: 823839558}
   - component: {fileID: 823839557}
-  - component: {fileID: 823839560}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -626,27 +620,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 823839556}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -40.24, y: -1, z: -1}
+  m_LocalPosition: {x: -25.500002, y: -1, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &823839560
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 823839556}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b96afe97cc6050b4a85a5c08c79057ed, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  followObject: {fileID: 350903366}
-  followOffset: {x: 12, y: 0}
-  speed: 5
 --- !u!1001 &843842553
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -734,7 +713,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4478429229462651703, guid: 98599753824859442bef15b74d2675b5, type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4478429229462651703, guid: 98599753824859442bef15b74d2675b5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1532,7 +1511,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7296781610324529157, guid: 08d9c94f0b856f24cb61aa5481bcb377, type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7296781610324529157, guid: 08d9c94f0b856f24cb61aa5481bcb377, type: 3}
       propertyPath: m_LocalPosition.x
