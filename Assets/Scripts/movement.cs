@@ -11,10 +11,13 @@ public class movement : MonoBehaviour
     private Rigidbody2D rb;
     private bool isGrounded = false;
 
+    private SpriteRenderer spriteRenderer;
+
     void Start()
     {
         // Get the Rigidbody2D attached to the player
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     void Update()
@@ -37,6 +40,12 @@ public class movement : MonoBehaviour
             horizontalInput * speed,
             rb.velocity.y
         );
+
+        // Flip the sprite to match the direction
+        if (speed != 0f)
+        {
+            spriteRenderer.flipX = horizontalInput < 0f;
+        }
     }
 
     // Check whether the player touches the ground
