@@ -20,6 +20,8 @@ public class movement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
+
+        
     }
 
     void Update()
@@ -60,6 +62,16 @@ public class movement : MonoBehaviour
         {
             isGrounded = true;
         }
+
+        if(collision.gameObject.CompareTag("Hazard"))
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+            
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Damage();
+
+        }
     }
 
     // Check when the player leaves the ground
@@ -77,6 +89,19 @@ public class movement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = true;
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Hazard"))
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Damage();
+
         }
     }
 }
