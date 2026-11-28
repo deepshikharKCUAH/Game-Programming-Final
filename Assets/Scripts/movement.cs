@@ -12,12 +12,14 @@ public class movement : MonoBehaviour
     private bool isGrounded = false;
 
     private SpriteRenderer spriteRenderer;
+    private Animator anim;
 
     void Start()
     {
         // Get the Rigidbody2D attached to the player
         rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
+        anim = GetComponent<Animator>();
     }
 
     void Update()
@@ -34,6 +36,9 @@ public class movement : MonoBehaviour
     {
         // Get horizontal input
         float horizontalInput = Input.GetAxis("Horizontal");
+
+        // Play walking animation
+        anim.SetBool("Walking", Mathf.Abs(horizontalInput) > 0.0f);
 
         // Move using Rigidbody2D physics
         rb.velocity = new Vector2(
