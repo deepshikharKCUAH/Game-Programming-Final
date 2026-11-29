@@ -35,19 +35,6 @@ public class PlayerHealth : MonoBehaviour
                 health -= decay;
             }
 
-            if(health*100 >= 0.79)
-            {
-                uiText.color = Color.green;
-            }
-            if(health >= 0.39)
-            {
-                uiText.color = Color.yellow;
-            }
-            else
-            {
-                uiText.color = Color.red;
-            }
-
 
                 time = 0.0f; // Reset decay timer
         }
@@ -66,6 +53,18 @@ public class PlayerHealth : MonoBehaviour
                 SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 
             }
+        }
+        if (health >= 0.79)
+        {
+            uiText.color = Color.green;
+        }
+        else if (health >= 0.39)
+        {
+            uiText.color = Color.yellow;
+        }
+        else
+        {
+            uiText.color = Color.red;
         }
     }
 
