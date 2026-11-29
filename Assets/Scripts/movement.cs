@@ -11,10 +11,24 @@ public class movement : MonoBehaviour
     private Rigidbody2D rb;
     private bool isGrounded = false;
 
+    private SpriteRenderer spriteRenderer;
+    private Animator anim;
+
+    private bool isHit;
+    private bool invincible;
+    private float time = 0.0f;
+
     void Start()
     {
         // Get the Rigidbody2D attached to the player
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        anim = GetComponent<Animator>();
+
+        isHit = false;
+        invincible = false;
+
+        
     }
 
     void Update()
@@ -25,6 +39,22 @@ public class movement : MonoBehaviour
             rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
             isGrounded = false;
         }
+
+        // Giving player I-frames for 3 seconds
+        if(isHit && time < 2.0f)
+        {
+            invincible = true;
+            spriteRenderer.color = new Color(255, 0, 0, 255);
+            time += Time.deltaTime;
+
+        }
+        else
+        {
+            isHit = false;
+            invincible = false;
+            spriteRenderer.color = new Color(255, 255, 255, 255);
+            time = 0.0f;
+        }
     }
 
     void FixedUpdate()
@@ -32,19 +62,41 @@ public class movement : MonoBehaviour
         // Get horizontal input
         float horizontalInput = Input.GetAxis("Horizontal");
 
+        // Play walking animation
+        anim.SetBool("Walking", Mathf.Abs(horizontalInput) > 0.0f);
+
         // Move using Rigidbody2D physics
         rb.velocity = new Vector2(
             horizontalInput * speed,
             rb.velocity.y
         );
+
+        // Flip the sprite to match the direction
+        if (speed != 0f)
+        {
+            spriteRenderer.flipX = horizontalInput < 0f;
+        }
     }
 
-    // Check whether the player touches the ground
+    // Check whether the player touches the ground or hits an enemy
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = true;
+        }
+
+        if(collision.gameObject.CompareTag("Hazard") && invincible == false)
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+            
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Damage();
+
+            isHit = true;
+            invincible = true;
+
         }
     }
 
@@ -63,6 +115,23 @@ public class movement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             isGrounded = true;
+        }
+    }
+
+    // Check if player hits spikes
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Hazard") && invincible == false)
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Damage();
+
+            isHit = true;
+            invincible = true;
+
         }
     }
 }
