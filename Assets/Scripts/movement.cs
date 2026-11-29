@@ -102,7 +102,7 @@ public class movement : MonoBehaviour
         }
     }
 
-    // Check whether the player touches the ground or hits an enemy
+    // Check whether the player touches the ground or hits an enemy or a battery
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Ground"))
@@ -122,6 +122,17 @@ public class movement : MonoBehaviour
             invincible = true;
 
         }
+
+        if(collision.gameObject.CompareTag("Battery"))
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+            
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Heal();
+            // Debug.Log("Healing");
+        }
+
     }
 
     // Check when the player leaves the ground
@@ -142,7 +153,7 @@ public class movement : MonoBehaviour
         }
     }
 
-    // Check if player hits spikes
+    // Check if player hits spikes OR battery
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Hazard") && invincible == false)
@@ -156,6 +167,16 @@ public class movement : MonoBehaviour
             isHit = true;
             invincible = true;
 
+        }
+
+        if(collision.gameObject.CompareTag("Battery"))
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+            
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Heal();
+            // Debug.Log("Healing");
         }
     }
 }

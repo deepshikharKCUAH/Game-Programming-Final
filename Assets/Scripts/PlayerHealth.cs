@@ -13,6 +13,7 @@ public class PlayerHealth : MonoBehaviour
     public float health = 1.0f;
     public float decay = 0.5f;
     public float damage = 0.1f;
+    public float healing_amount = 0.1f;
 
     private Text uiText;
 
@@ -34,19 +35,6 @@ public class PlayerHealth : MonoBehaviour
                 health -= decay;
             }
 
-            if(health*100 >= 0.79)
-            {
-                uiText.color = Color.green;
-            }
-            if(health >= 0.39)
-            {
-                uiText.color = Color.yellow;
-            }
-            else
-            {
-                uiText.color = Color.red;
-            }
-
 
                 time = 0.0f; // Reset decay timer
         }
@@ -66,10 +54,27 @@ public class PlayerHealth : MonoBehaviour
 
             }
         }
+        if (health >= 0.79)
+        {
+            uiText.color = Color.green;
+        }
+        else if (health >= 0.39)
+        {
+            uiText.color = Color.yellow;
+        }
+        else
+        {
+            uiText.color = Color.red;
+        }
     }
 
     public void Damage()
     {
         health -= damage;
+    }
+
+    public void Heal()
+    {
+        health += healing_amount;
     }
 }
