@@ -38,6 +38,17 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
+    // See if enemy has collided with projectile
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        GameObject collidedWith = collision.gameObject;
+
+        if (collidedWith.CompareTag("Projectile"))
+        {
+            Destroy(gameObject);
+        }
+    }
+
     //void FixedUpdate()
     //{
     //    // Random direction change
