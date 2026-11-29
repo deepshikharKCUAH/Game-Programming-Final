@@ -5,7 +5,7 @@ using UnityEngine;
 public class Battery_Script : MonoBehaviour
 {
 
-
+    // I (Aaron) suggest using speed of 0.2 and upperBound that is 0.1 above battery starting position and lowerBound that is below battery starting position by 0.1
     
     public float speed = 0.5f;
     public float leftAndRightEdge = 0f;
