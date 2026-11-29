@@ -160,7 +160,7 @@ Transform:
   - {fileID: 116797488}
   - {fileID: 325009910}
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &116797488 stripped
 Transform:
@@ -1344,7 +1344,7 @@ Transform:
   - {fileID: 1925046153}
   - {fileID: 15846952}
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1445940637 stripped
 Transform:
@@ -1904,7 +1904,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 761125026850309998, guid: 09520344e0416a34ea588a323c85f763, type: 3}
       propertyPath: m_RootOrder
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 761125026850309998, guid: 09520344e0416a34ea588a323c85f763, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1957,7 +1957,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3697768345476919986, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
       propertyPath: m_RootOrder
-      value: 9
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3697768345476919986, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
       propertyPath: m_LocalPosition.x
