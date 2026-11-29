@@ -98,6 +98,17 @@ public class movement : MonoBehaviour
             invincible = true;
 
         }
+
+        if(collision.gameObject.CompareTag("Battery"))
+        {
+            GameObject player_health_GO = GameObject.FindWithTag("Battery");
+            
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+
+            player_health.Heal();
+            Debug.Log("Healing");
+        }
+
     }
 
     // Check when the player leaves the ground

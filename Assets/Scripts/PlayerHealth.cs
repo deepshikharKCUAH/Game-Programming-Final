@@ -13,6 +13,7 @@ public class PlayerHealth : MonoBehaviour
     public float health = 1.0f;
     public float decay = 0.5f;
     public float damage = 0.1f;
+    public float healing_amount = 0.1f;
 
     private Text uiText;
 
@@ -71,5 +72,10 @@ public class PlayerHealth : MonoBehaviour
     public void Damage()
     {
         health -= damage;
+    }
+
+    public void Heal()
+    {
+        health += healing_amount;
     }
 }
