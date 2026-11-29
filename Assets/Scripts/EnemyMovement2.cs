@@ -47,4 +47,15 @@ public class EnemyMovement2 : MonoBehaviour
         //    speed *= -1;
         //}
     }
+
+    // See if enemy has collided with projectile
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        GameObject collidedWith = collision.gameObject;
+
+        if (collidedWith.CompareTag("Projectile"))
+        {
+            Destroy(gameObject);
+        }
+    }
 }

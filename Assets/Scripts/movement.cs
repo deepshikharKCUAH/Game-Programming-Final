@@ -1,6 +1,7 @@
 
 using System.Collections;
 using System.Collections.Generic;
+using UnityEditor.UI;
 using UnityEngine;
 
 public class movement : MonoBehaviour
@@ -17,6 +18,9 @@ public class movement : MonoBehaviour
     private bool isHit;
     private bool invincible;
     private float time = 0.0f;
+
+    public projectile proj;
+    public Transform Launch;
 
     void Start()
     {
@@ -55,6 +59,17 @@ public class movement : MonoBehaviour
             spriteRenderer.color = new Color(255, 255, 255, 255);
             time = 0.0f;
         }
+
+        // Fire projectile
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            Instantiate(proj, Launch.position, transform.rotation);
+
+            // Damage Player
+            GameObject player_health_GO = GameObject.FindWithTag("Health");
+            PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
+            player_health.Damage();
+        }
     }
 
     void FixedUpdate()
@@ -74,7 +89,16 @@ public class movement : MonoBehaviour
         // Flip the sprite to match the direction
         if (speed != 0f)
         {
-            spriteRenderer.flipX = horizontalInput < 0f;
+            //spriteRenderer.flipX = horizontalInput < 0f;
+
+            if (horizontalInput > 0f)
+            {
+                transform.rotation = Quaternion.Euler(0, 180, 0);
+            }
+            else if(horizontalInput < 0f)
+            {
+                transform.rotation = Quaternion.Euler(0, 0, 0);
+            }
         }
     }
 
