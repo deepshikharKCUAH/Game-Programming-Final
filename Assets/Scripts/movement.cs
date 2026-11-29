@@ -106,7 +106,7 @@ public class movement : MonoBehaviour
             PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
 
             player_health.Heal();
-            Debug.Log("Healing");
+            // Debug.Log("Healing");
         }
 
     }
@@ -152,7 +152,7 @@ public class movement : MonoBehaviour
             PlayerHealth player_health = player_health_GO.GetComponent<PlayerHealth>();
 
             player_health.Heal();
-            Debug.Log("Healing");
+            // Debug.Log("Healing");
         }
     }
 }

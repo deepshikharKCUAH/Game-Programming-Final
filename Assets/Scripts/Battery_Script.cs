@@ -4,6 +4,9 @@ using UnityEngine;
 
 public class Battery_Script : MonoBehaviour
 {
+
+
+    
     // Start is called before the first frame update
     void Start()
     {
@@ -15,4 +18,18 @@ public class Battery_Script : MonoBehaviour
     {
         
     }
+
+
+
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            Destroy(this.gameObject); // Destructor
+
+        }
+    }
+
+
 }
