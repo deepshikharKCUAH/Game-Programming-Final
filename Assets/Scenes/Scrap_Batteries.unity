@@ -691,11 +691,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.43
+      value: -5.53
       objectReference: {fileID: 0}
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1564,6 +1564,7 @@ GameObject:
   - component: {fileID: 1722028673}
   - component: {fileID: 1722028672}
   - component: {fileID: 1722028671}
+  - component: {fileID: 1722028674}
   m_Layer: 0
   m_Name: battery
   m_TagString: Battery
@@ -1583,6 +1584,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bce882b627d9d5e488edfca693bcd2e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  speed: 0.5
+  leftAndRightEdge: 0
+  upperBound: 0.1
+  lowerBound: -0.1
 --- !u!212 &1722028672
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1642,12 +1647,28 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1722028670}
   m_LocalRotation: {x: 0, y: 0, z: -0.38268343, w: 0.92387956}
-  m_LocalPosition: {x: -29.97, y: -4.07, z: 0}
+  m_LocalPosition: {x: -30, y: -4, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -45}
+--- !u!70 &1722028674
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722028670}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 0.2, y: 0.4}
+  m_Direction: 0
 --- !u!1001 &1993304611
 PrefabInstance:
   m_ObjectHideFlags: 0

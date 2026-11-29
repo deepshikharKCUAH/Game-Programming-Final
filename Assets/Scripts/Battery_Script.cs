@@ -7,16 +7,41 @@ public class Battery_Script : MonoBehaviour
 
 
     
-    // Start is called before the first frame update
-    void Start()
+    public float speed = 0.5f;
+    public float leftAndRightEdge = 0f;
+    public float upperBound = 0.1f;
+    public float lowerBound = -0.1f;
+    
+
+    private SpriteRenderer spriteRenderer;
+
+    void Awake()
     {
-        
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+        // Basic Movement
+        Vector3 pos = transform.position;
+        pos.y += speed * Time.deltaTime;
+        transform.position = pos;
+
+        // Changing Direction at the edges
+        if (pos.y < lowerBound)
+        {
+            speed = Mathf.Abs(speed);
+        }
+        else if (pos.y > upperBound)
+        {
+            speed = -Mathf.Abs(speed);
+        }
+
+        //// Flip the sprite to match the direction
+        //if (speed != 0f)
+        //{
+        //    spriteRenderer.flipX = speed > 0f;
+        //}
     }
 
 
@@ -31,5 +56,7 @@ public class Battery_Script : MonoBehaviour
         }
     }
 
+
+    
 
 }
