@@ -9,6 +9,7 @@ TagManager:
   - Health
   - Battery
   - Projectile
+  - WinCondition
   layers:
   - Default
   - TransparentFX
