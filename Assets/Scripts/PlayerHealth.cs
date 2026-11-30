@@ -22,7 +22,8 @@ public class PlayerHealth : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        uiText = GetComponent<Text>();    
+        uiText = GetComponent<Text>();
+        scene = SceneManager.GetActiveScene();
     }
 
     // Update is called once per frame
@@ -30,7 +31,7 @@ public class PlayerHealth : MonoBehaviour
     {
         if(time > 2.0f && health > 0.0f)
         {
-            if(health > 0.0f)
+            if(health > 0.0f && (scene.name != "Level1"))
             {
                 health -= decay;
             }
