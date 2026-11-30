@@ -482,15 +482,15 @@ RectTransform:
   m_GameObject: {fileID: 1755025529}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 1}
+  m_LocalScale: {x: 2.5, y: 2.5, z: 1}
   m_Children: []
   m_Father: {fileID: 1085981719}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -700}
-  m_SizeDelta: {x: 500, y: 200}
+  m_AnchoredPosition: {x: 0, y: -1670}
+  m_SizeDelta: {x: 500, y: 1000}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1755025531
 MonoBehaviour:
@@ -525,7 +525,16 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: The AI Empire Has Fallen
+  m_Text: "THE AI EMPIRE HAS FALLEN!!\n\n\nThe mighty rustbucket has saved the day!
+    After hijacking the source \ncode, he was able to successfully trigger the kill
+    code and end the \nlong reign of robotic rule.\n\n\nSuch a victory has come at
+    a cost though. Rustbucket was unable to \nsave his comrads from their virus and
+    through his actions, he is \nthe last known survivor of his kind.\n\n\nIn the
+    wake of the caos, the humans must now try to rebuild what has\nbeen lost and
+    hope to never bring about again what once was. \n\n\nRustbucket now ventures
+    forth and wanders the earth in search of any\nandroids who might still be left
+    in the hope of capturing and\ncuring them, though he holds out little hope.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRustbucket
+    shall return . . ."
 --- !u!222 &1755025532
 CanvasRenderer:
   m_ObjectHideFlags: 0
