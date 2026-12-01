@@ -26,4 +26,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Scrap_Enemies.unity
     guid: f6a7766bdb63d9b4ba11eb82364b193f
+  - enabled: 1
+    path: Assets/Scenes/WinScene.unity
+    guid: b0124efac319f364e8e48b2690550ef2
   m_configObjects: {}

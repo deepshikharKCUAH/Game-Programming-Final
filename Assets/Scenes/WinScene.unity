@@ -555,4 +555,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bcd2b313ab795b4081b31ba66805984, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 30
+  speed: 50

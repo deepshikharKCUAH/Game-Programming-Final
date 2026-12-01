@@ -1050,7 +1050,7 @@ Transform:
   - {fileID: 1322423175}
   - {fileID: 94375947}
   m_Father: {fileID: 0}
-  m_RootOrder: 16
+  m_RootOrder: 15
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &306069605
 PrefabInstance:
@@ -1283,7 +1283,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2488572710735951668, guid: e7fe0115dbf72334f91776b4a0b2be7e, type: 3}
       propertyPath: m_RootOrder
-      value: 17
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 2488572710735951668, guid: e7fe0115dbf72334f91776b4a0b2be7e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1491,7 +1491,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7142277434692302842, guid: 36d00f49854b5194fa5d21630d0ee04a, type: 3}
       propertyPath: m_RootOrder
-      value: 27
+      value: 26
       objectReference: {fileID: 0}
     - target: {fileID: 7142277434692302842, guid: 36d00f49854b5194fa5d21630d0ee04a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2408,7 +2408,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_RootOrder
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2839,7 +2839,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 634290954728519738, guid: 4fb3270d1f625264e97344cebc8183af, type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 634290954728519738, guid: 4fb3270d1f625264e97344cebc8183af, type: 3}
       propertyPath: m_AnchorMax.x
@@ -3063,7 +3063,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4573700607468349046, guid: 9e69be771daed9a449821eeeec1d2d2b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3205,7 +3205,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7296781610324529157, guid: 08d9c94f0b856f24cb61aa5481bcb377, type: 3}
       propertyPath: m_RootOrder
-      value: 19
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 7296781610324529157, guid: 08d9c94f0b856f24cb61aa5481bcb377, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3269,87 +3269,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 08d9c94f0b856f24cb61aa5481bcb377, type: 3}
---- !u!1001 &1197005854
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6027058753107576962, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: dialogueLines.Array.data[0].SpeakerName
-      value: Robo
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576962, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: dialogueLines.Array.data[1].SpeakerName
-      value: Robo
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576962, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: dialogueLines.Array.data[2].SpeakerName
-      value: Robo
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576962, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: dialogueLines.Array.data[0].DialogueText
-      value: I have found the source code!
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576962, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: dialogueLines.Array.data[1].DialogueText
-      value: '@#$& FJWO #$@ %%^(*........'
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576962, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: dialogueLines.Array.data[2].DialogueText
-      value: 'Of course.....Without the firmware upgrade I cannot process this information. '
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576963, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_Name
-      value: Floor Trigger
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_RootOrder
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 33.18
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -5.81
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6027058753107576975, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e960f8693a6c87f468f64d0877463dc0, type: 3}
 --- !u!1001 &1208532419
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4225,7 +4144,7 @@ Transform:
   - {fileID: 1118497554}
   - {fileID: 205189282}
   m_Father: {fileID: 0}
-  m_RootOrder: 15
+  m_RootOrder: 14
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1570217098
 PrefabInstance:
@@ -5117,7 +5036,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2828201405405453524, guid: cf2fdf73c118b5144800fadd6ed2abe5, type: 3}
       propertyPath: m_RootOrder
-      value: 25
+      value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 2828201405405453524, guid: cf2fdf73c118b5144800fadd6ed2abe5, type: 3}
       propertyPath: m_LocalPosition.x
