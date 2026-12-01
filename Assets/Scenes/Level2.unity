@@ -1837,8 +1837,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   time: 0
   health: 1
-  decay: 0.05
-  damage: 0.1
+  decay: 0.025
+  damage: 0.05
   healing_amount: 0.1
 --- !u!114 &998609676
 MonoBehaviour:
