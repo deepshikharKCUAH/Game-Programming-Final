@@ -28,5 +28,19 @@ public class EndGameText : MonoBehaviour
         pos.y += speed * Time.deltaTime;
         transform.position = pos;
 
+        if(Input.GetKeyDown(KeyCode.Escape))
+        {
+            QuitGame();
+        }
+
+    }
+
+    public void QuitGame()
+    {
+    #if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+    #else
+                Application.Quit();
+    #endif
     }
 }
