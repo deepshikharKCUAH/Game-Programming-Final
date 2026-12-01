@@ -800,6 +800,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3697768345476919989, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
+      propertyPath: m_FlipX
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3697768345476919993, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
       propertyPath: m_Name
       value: Enemy2 (1)
@@ -922,6 +926,10 @@ PrefabInstance:
     - target: {fileID: 3697768345476919986, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3697768345476919989, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
+      propertyPath: m_FlipX
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3697768345476919993, guid: 2454e094f6ca33343b3d75e40e5980cf, type: 3}
       propertyPath: m_Name
